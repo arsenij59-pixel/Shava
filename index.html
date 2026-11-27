@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Любимая Шаурма — свежая и натуральная</title>
+  <meta name="description" content="Готовим шаурму только из свежих продуктов. Без вредных добавок и заморозки.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌯</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Фоновые декоративные элементы (зелень, овощи) -->
+  <div class="bg-decorations">
+    <span class="decor decor-1">🌿</span>
+    <span class="decor decor-2">🍅</span>
+    <span class="decor decor-3">🌶️</span>
+    <span class="decor decor-4">🥑</span>
+    <span class="decor decor-5">🌿</span>
+  </div>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <span class="logo__title">ЛЮБИМАЯ</span>
+        <span class="logo__subtitle">ШАУРМА</span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#about">О НАС</a>
+        <a href="#menu">МЕНЮ</a>
+        <a href="#delivery">ДОСТАВКА</a>
+        <a href="#contacts">КОНТАКТЫ</a>
+      </nav>
+
+      <button class="burger" id="burger" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="container hero__inner">
+      
+      <!-- Левая часть с картинкой -->
+      <div class="hero__image-wrapper">
+        <div class="hero__plate"></div>
+        <!-- Ваша картинка с белым фоном -->
+        <img src="img/shawarma-white.png" alt="Свежая шаурма" class="hero__img">
+      </div>
+
+      <!-- Правая часть с текстом -->
+      <div class="hero__text">
+        <div class="hero__welcome">ДОБРО ПОЖАЛОВАТЬ В</div>
+        <h1 class="hero__title">ЛЮБИМАЯ<br>ШАУРМА</h1>
+        <p class="hero__desc">
+          А что если бы шаурма была без вредного майонеза, искусственных добавок и замороженного мяса? Только свежие овощи, сочное мясо на гриле и фирменный соус...
+        </p>
+        <div class="hero__actions">
+          <a href="#menu" class="btn btn--black">ЗАКАЗАТЬ</a>
+          <a href="#delivery" class="btn btn--outline">УСЛОВИЯ ДОСТАВКИ</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MENU (Хиты) ================= -->
+  <section class="section" id="menu">
+    <div class="container">
+      <div class="section__head">
+        <h2 class="section__title">Наши хиты</h2>
+      </div>
+      
+      <div class="menu-grid">
+        <!-- Карточка 1 (с вашей темной картинкой) -->
+        <div class="card">
+          <div class="card__img-wrapper">
+            <!-- Ваша картинка с темным фоном -->
+            <img src="img/shawarma-dark.jpg" alt="Огненная шаурма" class="card__img">
+          </div>
+          <div class="card__content">
+            <h3 class="card__title">Огненная</h3>
+            <p class="card__desc">Сочное мясо, халапеньо, острый соус и много зелени.</p>
+            <div class="card__bottom">
+              <span class="card__price">290 ₽</span>
+              <button class="btn btn--black btn--small">В КОРЗИНУ</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Карточка 2 -->
+        <div class="card">
+          <div class="card__img-wrapper card__img-wrapper--light">
+            <img src="img/shawarma-white.png" alt="Классическая шаурма" class="card__img" style="transform: scale(1.1);">
+          </div>
+          <div class="card__content">
+            <h3 class="card__title">Классическая</h3>
+            <p class="card__desc">Курица на гриле, свежие овощи и наш секретный белый соус.</p>
+            <div class="card__bottom">
+              <span class="card__price">250 ₽</span>
+              <button class="btn btn--black btn--small">В КОРЗИНУ</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer" id="contacts">
+    <div class="container footer__inner">
+      <a href="#" class="logo">
+        <span class="logo__title">ЛЮБИМАЯ</span>
+        <span class="logo__subtitle">ШАУРМА</span>
+      </a>
+      <p class="footer__copy">© 2024 Любимая Шаурма. Свежесть в каждом кусочке.</p>
+      <div class="footer__socials">
+        <a href="#">ВК</a>
+        <a href="#">ТГ</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= COOKIE BANNER ================= -->
+  <div class="cookie-banner" id="cookieBanner">
+    <p>Мы собираем <a href="#">файлы cookie</a>, чтобы быть удобнее для вас</p>
+    <button class="btn btn--outline btn--small" id="cookieAccept">Хорошо</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
